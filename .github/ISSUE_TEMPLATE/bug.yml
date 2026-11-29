@@ -1,0 +1,67 @@
+name: Bug report
+description: Something in one of the addons is broken or wrong.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. Please search existing issues first in case it's already known.
+  - type: dropdown
+    id: addon
+    attributes:
+      label: Addon
+      options:
+        - Craft or Miss Forever
+        - BiS or Miss Forever
+        - Turn In Everything
+        - Craft or Miss (TBC)
+        - BiS or Miss (TBC)
+    validations:
+      required: true
+  - type: input
+    id: addon-version
+    attributes:
+      label: Addon version
+      description: Shown in the CurseForge app, or on the Version line of the addon's .toc file.
+      placeholder: e.g. 0.1.18-alpha
+    validations:
+      required: true
+  - type: dropdown
+    id: game-version
+    attributes:
+      label: Game version
+      options:
+        - Forever
+        - TBC Anniversary
+    validations:
+      required: true
+  - type: input
+    id: class
+    attributes:
+      label: Class
+      placeholder: e.g. Paladin
+    validations:
+      required: true
+  - type: input
+    id: level
+    attributes:
+      label: Level
+      placeholder: e.g. 34
+    validations:
+      required: true
+  - type: input
+    id: zone
+    attributes:
+      label: Zone
+      description: Where you were when it happened.
+      placeholder: e.g. Stranglethorn Vale
+    validations:
+      required: false
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what you saw instead. Paste any Lua error in full and drag in screenshots if you have them.
+    validations:
+      required: true
